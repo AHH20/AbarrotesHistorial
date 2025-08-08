@@ -8,7 +8,7 @@ public class ServiceClient {
     public Retrofit BuildRetrofitClient() {
         Retrofit retrofit = new Retrofit.Builder()
 //                .baseUrl("https://70beae306da5.ngrok-free.app/api/")
-                .baseUrl("https://72b4545d2882.ngrok-free.app/api/")
+                .baseUrl("https://f888a1edb74a.ngrok-free.app/api/")
                 .addConverterFactory(GsonConverterFactory.create())
                 .build();
         return retrofit;

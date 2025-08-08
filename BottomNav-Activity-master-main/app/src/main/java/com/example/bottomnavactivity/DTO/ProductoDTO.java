@@ -5,7 +5,7 @@ import java.util.ArrayList;
 
 public class ProductoDTO {
 
-    // 🔧 CORRECCIÓN: Poner las versiones en minúsculas primero (como las devuelve tu API)
+   
     @SerializedName(value = "productoId", alternate = {"ProductoId", "PRODUCTOID", "id", "Id", "ID"})
     private String productoId;
 
